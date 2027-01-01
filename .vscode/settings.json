@@ -1,7 +1,6 @@
 {
   "[git-commit]": {
-    "editor.rulers": [72],
-    "rewrap.wrappingColumn": 72
+    "editor.rulers": [72]
   },
   "[json]": {
     "editor.wordWrap": "on"
@@ -21,7 +20,6 @@
   "livePreview.defaultPreviewPath": "docs/_build/html",
   "prettier.documentSelectors": ["**/*.qmd"],
   "redhat.telemetry.enabled": false,
-  "rewrap.wrappingColumn": 88,
   "search.exclude": {
     "**/uv.lock": true
   },
